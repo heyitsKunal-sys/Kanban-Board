@@ -1,0 +1,123 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+html {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+:root {
+    --bg--color: #000000;
+    --bg--task--color: #302f2f;
+    --bg--button--color: #32303084;
+    --primary--text--color: #f4f4f4f4;
+    --delete--color: #ff0000;
+
+
+    /* padding variables */
+    --nav--padding: 15px;
+    --section--padding: 15px 30px;
+    --padding--s: 5px;
+    --padding--m: 10px;
+    --padding--l: 15px;
+    --padding--xl: 20px;
+    --padding--xxl: 30px;
+
+    /* border radius variables */
+
+    --border--radius-s: 5px;
+    --border--radius-m: 10px;
+    --border--radius-l: 15px;
+    --border--radius-xl: 20px;
+    --border--radius-xxl: 30px;
+
+}
+
+body {
+
+    background-color: var(--bg--color);
+    color: var(--primary--text--color);
+}
+
+main {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+}
+
+nav {
+    padding: var(--nav--padding);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+nav button {
+    background-color: var(--bg--button--color);
+    border: none;
+    outline: none;
+    color: var(--primary--text--color);
+    padding: var(--padding--m) var(--padding--l);
+    cursor: pointer;
+    border-radius: var(--border--radius-m);
+}
+
+section {
+    padding: var(--section--padding);
+    display: flex;
+    flex-grow: 1;
+    /* flex grow 1 means jitna bhi area parent ka bcha h vo isko de de do. but display flex hona chahiye */
+    justify-content: space-between;
+    /* background-color: */
+    gap: var(--padding--xxl);
+}
+
+section .task-column {
+    background-color: var(--bg--button--color);
+    flex-grow: 1;
+    border-radius: var(--border--radius-l);
+    padding: var(--padding--m);
+    
+}
+
+section .task-column .heading {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--padding--m);
+}
+
+section .task-column .task {
+    background-color: var(--bg--task--color);
+    padding: var(--padding--m);
+    border-radius: var(--border--radius-l);
+    display: flex;
+    flex-direction: column;
+    gap: var(--padding--s);
+    cursor: grab;
+
+}
+
+section .task-column .task button {
+    padding: var(--padding--s) var(--padding--m);
+    align-self: flex-end;
+    cursor: pointer;
+    border-radius: var(--border--radius-m);
+    border: none;
+    outline: none;
+    background-color: var(--delete--color);
+    color: var(--primary--text--color);
+
+}
