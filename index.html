@@ -12,7 +12,7 @@
     <main>
         <nav>
             <div class="left">Kanban</div>
-            <div class="right"><button>Add new task</button></div>
+            <div class="right"><button id="toggle-modal">Add new task</button></div>
 
         </nav>
         <section class="board">
@@ -23,11 +23,11 @@
                 </div>
 
 
-                <div draggable="true" class="task">
+                <!-- <div draggable="true" class="task">
                     <h2>Task 1</h2>
                     <p>Description for Task 1</p>
                     <button>Delete</button>
-                </div>
+                </div> -->
             </div>
             <div id="progress" class="task-column ">
                 <div class="heading">
@@ -48,6 +48,15 @@
         </section>
 
     </main>
+    <div class="modal add new task">
+        <div class="bg"></div>
+        <div class="center">
+
+            <input id="task-title-input" type="text" placeholder="Task Title">
+            <textarea id="task-desc-input" placeholder="Task Description"></textarea>
+            <button id="add-new-task" class="add-task-button">Add Task</button>
+        </div>
+    </div>
     <script src="script.js"></script>
 
 </body>
