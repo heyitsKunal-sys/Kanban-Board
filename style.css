@@ -88,7 +88,16 @@ section .task-column {
     flex-grow: 1;
     border-radius: var(--border--radius-l);
     padding: var(--padding--m);
+    display: flex;
+    gap: var(--padding--m);
+    flex-direction: column;
+    transition: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
     
+    
+}
+section .task-column.hover-over {
+    border: 2px dashed var(--primary--text--color);
+    scale: 1.05;
 }
 
 section .task-column .heading {
@@ -110,6 +119,7 @@ section .task-column .task {
 
 }
 
+
 section .task-column .task button {
     padding: var(--padding--s) var(--padding--m);
     align-self: flex-end;
@@ -119,5 +129,5 @@ section .task-column .task button {
     outline: none;
     background-color: var(--delete--color);
     color: var(--primary--text--color);
-
 }
+
